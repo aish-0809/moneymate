@@ -16,6 +16,7 @@ app.use(express.static("public"));
 
 app.use("/api/feedback", require("./routes/feedback"));
 app.use("/api/votes", require("./routes/votes"));
+app.use("/api/budgets", require("./routes/budgets"));
 
 // 6. Start the server
 app.listen(PORT, () => {

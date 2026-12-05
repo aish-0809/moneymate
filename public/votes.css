@@ -1,0 +1,54 @@
+.vote-box {
+  background: white;
+  max-width: 900px;
+  margin: 0 auto 25px;
+  padding: 20px 25px;
+  border-radius: 14px;
+  border-left: 6px solid #1565c0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.vote-box h3 {
+  color: #1565c0;
+  margin-bottom: 12px;
+}
+
+.vote-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.vote-btn {
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 24px;
+  border: 2px solid #1565c0;
+  border-radius: 30px;
+  background: white;
+  color: #1565c0;
+  cursor: pointer;
+}
+
+.vote-btn:hover {
+  background: #e3f2fd;
+}
+
+.vote-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.vote-message {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+.vote-count {
+  margin-top: 8px;
+  font-size: 16px;
+  color: #555;
+}

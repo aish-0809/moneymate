@@ -3,6 +3,7 @@ const express = require("express");
 
 // 2. Create our server application
 const app = express();
+const db = require("./database");
 
 // 3. Choose the port (the "door number" of our server)
 const PORT = 3000;

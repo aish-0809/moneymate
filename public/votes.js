@@ -68,3 +68,10 @@ function sendVote(isHelpful) {
     })
     .catch(function () {});
 }
+// Refresh the counter text when the language button is clicked
+var langBtnVotes = document.querySelector(".lang-btn");
+if (langBtnVotes && voteBox) {
+  langBtnVotes.addEventListener("click", function () {
+    setTimeout(showCounts, 50);
+  });
+}

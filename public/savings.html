@@ -6,6 +6,7 @@
   <title>Savings and Budgeting - MoneyMate</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="votes.css">
+  <link rel="stylesheet" href="budgets.css">
 </head>
 <body>
 
@@ -106,6 +107,14 @@
     <button class="btn calc-btn" onclick="calculateBudget()" data-kn="ಲೆಕ್ಕ ಹಾಕಿ">Calculate</button>
 
     <div id="budget-result" class="result-box"></div>
+        <button class="save-btn" id="save-btn" data-kn="💾 ಈ ಫಲಿತಾಂಶ ಉಳಿಸಿ">💾 Save this result</button>
+    <p class="save-msg" id="save-msg"></p>
+  </section>
+
+  <section class="topic">
+    <h2 data-kn="📜 ನಿಮ್ಮ ಉಳಿತಾಯ ಇತಿಹಾಸ">📜 Your Saved History</h2>
+    <p data-kn="ಈ ಫೋನ್ ಅಥವಾ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಉಳಿಸಿದ ನಿಮ್ಮ ಹಿಂದಿನ ಲೆಕ್ಕಗಳು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ.">Your earlier results saved on this phone or computer appear here.</p>
+    <div id="history-box"></div>
   </section>
 <div class="vote-box" id="vote-box"></div>
 </main>
@@ -116,5 +125,6 @@
 
   <script src="script.js"></script>
   <script src="votes.js"></script>
+  <script src="budgets.js"></script>
 </body>
 </html>

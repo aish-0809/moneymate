@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback - MoneyMate</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">💰 MoneyMate</a>
+    <nav class="nav-links">
+      <a href="index.html" data-kn="ಮುಖಪುಟ">Home</a>
+      <a href="banking.html" data-kn="ಬ್ಯಾಂಕಿಂಗ್">Banking</a>
+      <a href="savings.html" data-kn="ಉಳಿತಾಯ">Savings</a>
+      <a href="fraud.html" data-kn="ವಂಚನೆ ಸುರಕ್ಷತೆ">Fraud Safety</a>
+      <a href="feedback.html" data-kn="ಅಭಿಪ್ರಾಯ">Feedback</a>
+      <a href="about.html" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</a>
+    </nav>
+    <button class="lang-btn" onclick="toggleLanguage()">ಕನ್ನಡ</button>
+  </header>
+
+  <main>
+
+    <section class="page-header">
+      <h1 data-kn="💬 ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ">💬 Your Feedback</h1>
+      <p data-kn="ಮನಿಮೇಟ್ ಅನ್ನು ಉತ್ತಮಗೊಳಿಸಲು ನಮಗೆ ಸಹಾಯ ಮಾಡಿ.">Help us make MoneyMate better.</p>
+    </section>
+
+    <section class="topic calculator">
+      <h2 data-kn="ನಿಮ್ಮ ಮಾತು ನಮಗೆ ಮುಖ್ಯ">We Would Love to Hear From You</h2>
+
+      <label for="fb-name" data-kn="ನಿಮ್ಮ ಹೆಸರು (ಐಚ್ಛಿಕ)">Your Name (optional)</label>
+      <input type="text" id="fb-name" maxlength="50" placeholder="Example: Ramesh" data-kn-placeholder="ಉದಾಹರಣೆ: ರಮೇಶ್">
+
+      <label for="fb-message" data-kn="ನಿಮ್ಮ ಸಂದೇಶ">Your Message</label>
+      <textarea id="fb-message" maxlength="500" rows="5" placeholder="Write your feedback here" data-kn-placeholder="ನಿಮ್ಮ ಅಭಿಪ್ರಾಯವನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ"></textarea>
+
+      <label data-kn="ನಮಗೆ ರೇಟಿಂಗ್ ನೀಡಿ (ಐಚ್ಛಿಕ)">Rate Us (optional)</label>
+      <div class="stars" id="stars">
+        <button type="button" class="star" data-value="1">★</button>
+        <button type="button" class="star" data-value="2">★</button>
+        <button type="button" class="star" data-value="3">★</button>
+        <button type="button" class="star" data-value="4">★</button>
+        <button type="button" class="star" data-value="5">★</button>
+      </div>
+
+      <button class="btn calc-btn" id="fb-submit" data-kn="ಕಳುಹಿಸಿ">Send Feedback</button>
+
+      <div id="fb-result" class="result-box"></div>
+
+      <p class="privacy-note" data-kn="🔒 ದಯವಿಟ್ಟು ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆ, ಬ್ಯಾಂಕ್ ವಿವರ ಅಥವಾ ಒಟಿಪಿ ಬರೆಯಬೇಡಿ.">🔒 Please do not write your phone number, bank details or OTP here.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p data-kn="© 2026 MoneyMate | ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಹಣಕಾಸು ಸಾಕ್ಷರತೆ">© 2026 MoneyMate | Financial Literacy for Rural Households</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="feedback.js"></script>
+</body>
+</html>

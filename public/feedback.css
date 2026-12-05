@@ -1,0 +1,38 @@
+.calculator textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  font-family: inherit;
+  border: 2px solid #90caf9;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+.calculator textarea:focus {
+  outline: none;
+  border-color: #1565c0;
+}
+
+.stars {
+  display: flex;
+  gap: 6px;
+}
+
+.star {
+  background: none;
+  border: none;
+  font-size: 44px;
+  color: #cfd8dc;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.star.active {
+  color: #f9a825;
+}
+
+.privacy-note {
+  margin-top: 18px;
+  font-size: 16px;
+  color: #555;
+}

@@ -14,7 +14,9 @@ app.use(express.json());
 // 5. Serve all files inside the "public" folder (our website)
 app.use(express.static("public"));
 
+app.use("/api/feedback", require("./routes/feedback"));
 // 6. Start the server
 app.listen(PORT, () => {
   console.log("MoneyMate is running at http://localhost:" + PORT);
 });
+

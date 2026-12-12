@@ -1,8 +1,9 @@
-// 1. Load the SQLite library
-const Database = require("better-sqlite3");
+// 1. Load SQLite. It is built into Node.js (version 22.13 or newer),
+//    so nothing extra has to be installed or compiled.
+const { DatabaseSync } = require("node:sqlite");
 
 // 2. Open (or create) the database file
-const db = new Database("moneymate.db");
+const db = new DatabaseSync("moneymate.db");
 
 // 3. Create the three tables if they don't exist yet
 db.exec(`

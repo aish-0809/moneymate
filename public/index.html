@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MoneyMate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,9 +29,25 @@
   <main>
 
   <section class="hero">
+    <span class="hero-bubble b1"></span>
+    <span class="hero-bubble b2"></span>
+    <span class="hero-bubble b3"></span>
+    <span class="hero-float f1" aria-hidden="true">🪙</span>
+    <span class="hero-float f2" aria-hidden="true">📱</span>
+    <span class="hero-float f3" aria-hidden="true">🏦</span>
+    <span class="hero-float f4" aria-hidden="true">🐖</span>
     <h1 data-kn="ಮನಿಮೇಟ್‌ಗೆ ಸ್ವಾಗತ">Welcome to MoneyMate</h1>
     <p data-kn="ಬ್ಯಾಂಕಿಂಗ್, ಉಳಿತಾಯ ಮತ್ತು ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆಯನ್ನು ಸರಳ ಮಾತುಗಳಲ್ಲಿ ಕಲಿಯಿರಿ.">Learn banking, saving and online safety in simple words.</p>
-    <a href="banking.html" class="btn" data-kn="ಕಲಿಯಲು ಪ್ರಾರಂಭಿಸಿ">Start Learning</a>
+    <div class="hero-actions">
+      <a href="banking.html" class="btn" data-kn="ಕಲಿಯಲು ಪ್ರಾರಂಭಿಸಿ">Start Learning</a>
+      <a href="fraud.html" class="btn btn-ghost" data-kn="🛡️ ವಂಚನೆ ಸುರಕ್ಷತೆ">🛡️ Fraud Safety</a>
+    </div>
+    <div class="hero-chips">
+      <span class="chip" data-kn="🏦 ಬ್ಯಾಂಕಿಂಗ್">🏦 Banking</span>
+      <span class="chip" data-kn="🐖 ಉಳಿತಾಯ">🐖 Saving</span>
+      <span class="chip" data-kn="🧮 ಬಜೆಟ್">🧮 Budgeting</span>
+      <span class="chip" data-kn="📱 ಯುಪಿಐ">📱 UPI</span>
+    </div>
   </section>
 
   <section class="intro">
@@ -40,6 +59,8 @@
       rural family learn these things easily.
     </p>
   </section>
+
+  <h2 class="section-title" data-kn="ನೀವು ಏನು ಕಲಿಯಬೇಕು?">What do you want to learn?</h2>
 
   <section class="cards">
     <a href="banking.html" class="card">
@@ -67,6 +88,33 @@
     </a>
   </section>
 
+  <h2 class="section-title" data-kn="ಕಲಿಯುವುದು ಹೇಗೆ?">How does it work?</h2>
+
+  <section class="steps">
+    <div class="step">
+      <div class="step-icon">📖</div>
+      <h3 data-kn="ಓದಿ">Read</h3>
+      <p data-kn="ಸರಳ ಮಾತುಗಳಲ್ಲಿ ಬರೆದ ಪಾಠಗಳನ್ನು ಓದಿ.">Read lessons written in simple words.</p>
+    </div>
+    <div class="step">
+      <div class="step-icon">🧮</div>
+      <h3 data-kn="ಪ್ರಯತ್ನಿಸಿ">Try</h3>
+      <p data-kn="ಬಜೆಟ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಸ್ವಂತ ಲೆಕ್ಕ ಹಾಕಿ.">Use the budget calculator with your own numbers.</p>
+    </div>
+    <div class="step">
+      <div class="step-icon">🛡️</div>
+      <h3 data-kn="ಸುರಕ್ಷಿತವಾಗಿರಿ">Stay safe</h3>
+      <p data-kn="ವಂಚನೆಗಳನ್ನು ಗುರುತಿಸಿ ನಿಮ್ಮ ಕುಟುಂಬವನ್ನು ರಕ್ಷಿಸಿ.">Spot scams and protect your family.</p>
+    </div>
+  </section>
+
+  <section class="tip-card">
+    <h2 data-kn="💡 ನಿಮಗೆ ಗೊತ್ತೇ?">💡 Did you know?</h2>
+    <p class="tip-text" id="tip-text"></p>
+    <button class="tip-btn" id="tip-next" type="button" data-kn="ಮುಂದಿನ ಸಲಹೆ →">Next tip →</button>
+    <div class="tip-dots" id="tip-dots"></div>
+  </section>
+
 </main>
 
   <!-- FOOTER -->
@@ -75,5 +123,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="enhance.js"></script>
 </body>
 </html>

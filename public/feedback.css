@@ -4,13 +4,16 @@
   font-size: 18px;
   font-family: inherit;
   border: 2px solid #90caf9;
-  border-radius: 8px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: border-color 0.2s, box-shadow 0.2s;
   resize: vertical;
 }
 
 .calculator textarea:focus {
   outline: none;
   border-color: #1565c0;
+  box-shadow: 0 0 0 4px rgba(30, 136, 229, 0.2);
 }
 
 .stars {
@@ -25,6 +28,14 @@
   color: #cfd8dc;
   cursor: pointer;
   line-height: 1;
+  min-width: 48px;
+  min-height: 48px;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.star:hover {
+  transform: scale(1.25) rotate(-8deg);
+  color: #ffca28;
 }
 
 .star.active {

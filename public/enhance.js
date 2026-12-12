@@ -191,6 +191,65 @@
   });
   showRule();
 
+  // ---------- 6b. Fraud page: videos (click to play, checked automatically) ----------
+  var videoSections = document.querySelectorAll(".topic.has-video");
+
+  function refreshVideoLayout() {
+    // two columns only if at least one video in the section is still visible
+    videoSections.forEach(function (sec) {
+      var shown = Array.prototype.some.call(
+        sec.querySelectorAll(".video-box"),
+        function (b) { return !b.hasAttribute("hidden"); }
+      );
+      sec.classList.toggle("with-videos", shown);
+    });
+  }
+
+  document.querySelectorAll(".video-box").forEach(function (box) {
+    var id = box.getAttribute("data-yt");
+    var playBtn = box.querySelector(".video-play");
+
+    // Click: replace the picture with the real player (loads only when asked)
+    if (playBtn) {
+      playBtn.addEventListener("click", function () {
+        var frame = document.createElement("iframe");
+        frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
+        frame.title = "Video";
+        frame.allow = "accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";
+        frame.setAttribute("allowfullscreen", "");
+        frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+        playBtn.replaceWith(frame);
+      });
+    }
+
+    // Ask YouTube if this video still exists and can be embedded.
+    // Removed (404) or embedding-off (401 / 403) videos are hidden automatically.
+    // If the person is offline, the video simply stays and "Watch on YouTube" is there.
+    if (window.fetch) {
+      fetch("https://www.youtube.com/oembed?format=json&url=" +
+            encodeURIComponent("https://www.youtube.com/watch?v=" + id))
+        .then(function (r) {
+          if (r.status === 401 || r.status === 403 || r.status === 404) {
+            box.setAttribute("hidden", "");
+            refreshVideoLayout();
+            return null;
+          }
+          return r.ok ? r.json() : null;
+        })
+        .then(function (info) {
+          if (!info) return;
+          var ch = box.querySelector(".video-channel");
+          if (ch && info.author_name) {
+            ch.textContent = ((typeof currentLang !== "undefined" && currentLang === "kn")
+              ? "ಚಾನೆಲ್: " : "Channel: ") + info.author_name;
+            ch.setAttribute("data-name", info.author_name);
+          }
+        })
+        .catch(function () {});
+    }
+  });
+  refreshVideoLayout();
+
   // ---------- 7. Keep our texts in the right language ----------
   var langBtn = document.querySelector(".lang-btn");
   if (langBtn) {
@@ -198,6 +257,9 @@
       setTimeout(function () {
         showTip(false);
         showRule();
+        document.querySelectorAll(".video-channel[data-name]").forEach(function (ch) {
+          ch.textContent = (lang() === "kn" ? "ಚಾನೆಲ್: " : "Channel: ") + ch.getAttribute("data-name");
+        });
       }, 60);
     });
   }

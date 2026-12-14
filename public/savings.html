@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Savings and Budgeting - MoneyMate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="votes.css">
   <link rel="stylesheet" href="budgets.css">
@@ -89,6 +92,12 @@
       <li data-kn="ಅಗತ್ಯಗಳು ಮತ್ತು ಉಳಿತಾಯದ ನಂತರ ಉಳಿದ ಹಣವನ್ನು ಮಾತ್ರ ಖರ್ಚು ಮಾಡಿ.">Spend only what is left after needs and savings.</li>
     </ol>
     <div class="tip-box" data-kn="💡 ಒಳ್ಳೆಯ ನಿಯಮ: ಅಗತ್ಯಗಳಿಗೆ 50%, ಬಯಕೆಗಳಿಗೆ 30%, ಉಳಿತಾಯಕ್ಕೆ 20%. ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ಸರಿಹೊಂದುವಂತೆ ಬದಲಿಸಿಕೊಳ್ಳಿ.">💡 A good rule: 50% for needs, 30% for wants, 20% for savings. Adjust it to fit your family.</div>
+    <div class="rule-bar" role="group" aria-label="50 30 20 rule">
+      <button type="button" class="rule-seg" data-rule="needs" data-kn="50% ಅಗತ್ಯ">50% Needs</button>
+      <button type="button" class="rule-seg" data-rule="wants" data-kn="30% ಬಯಕೆ">30% Wants</button>
+      <button type="button" class="rule-seg" data-rule="save" data-kn="20% ಉಳಿತಾಯ">20% Savings</button>
+    </div>
+    <div class="rule-detail" id="rule-detail" aria-live="polite"></div>
   </section>
 
   <section class="topic calculator">
@@ -126,5 +135,6 @@
   <script src="script.js"></script>
   <script src="votes.js"></script>
   <script src="budgets.js"></script>
+  <script src="enhance.js"></script>
 </body>
 </html>

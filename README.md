@@ -26,11 +26,11 @@ This project was built for the **Community/Societal Project (1BCP308)**, topic #
 |---|---|---|
 | Frontend | HTML, CSS, JavaScript | Simple and runs in every browser |
 | Server | Node.js + Express | JavaScript on the server, small and beginner-friendly |
-| Database | SQLite (better-sqlite3) | Stored in a single file, no setup needed |
+| Database | SQLite (built into Node.js, `node:sqlite`) | Stored in a single file, nothing to install or compile |
 
 ## How to Run the Project
 
-You need [Node.js](https://nodejs.org) installed.
+You need [Node.js](https://nodejs.org) **version 22.13 or newer** (the LTS version is fine). The database is built into Node.js, so `npm install` only downloads Express.
 
 ```
 git clone https://github.com/aish-0809/moneymate.git

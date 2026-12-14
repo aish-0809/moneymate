@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spending Tracker - MoneyMate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">💰 MoneyMate</a>
+    <nav class="nav-links">
+      <a href="index.html" data-kn="ಮುಖಪುಟ">Home</a>
+      <a href="banking.html" data-kn="ಬ್ಯಾಂಕಿಂಗ್">Banking</a>
+      <a href="savings.html" data-kn="ಉಳಿತಾಯ">Savings</a>
+      <a href="tracker.html" data-kn="ಖರ್ಚು ಟ್ರ್ಯಾಕರ್">Tracker</a>
+      <a href="fraud.html" data-kn="ವಂಚನೆ ಸುರಕ್ಷತೆ">Fraud Safety</a>
+      <a href="feedback.html" data-kn="ಅಭಿಪ್ರಾಯ">Feedback</a>
+      <a href="about.html" data-kn="ನಮ್ಮ ಬಗ್ಗೆ">About</a>
+    </nav>
+    <button class="lang-btn" onclick="toggleLanguage()">ಕನ್ನಡ</button>
+  </header>
+
+  <main class="wide">
+    <section class="page-header">
+      <h1 data-kn="📒 ಖರ್ಚು ಟ್ರ್ಯಾಕರ್">📒 Spending Tracker</h1>
+      <p data-kn="ನಿಮ್ಮ ಆದಾಯ ಮತ್ತು ಖರ್ಚು ಬರೆದಿಡಿ. ಎಲ್ಲಿ ಉಳಿಸಬಹುದು ಎಂದು ನಾವು ಹೇಳುತ್ತೇವೆ.">Write down your income and spending. We will show where you can save.</p>
+    </section>
+
+    <div id="tracker-app"><p class="tk-loading">…</p></div>
+  </main>
+
+  <footer class="footer">
+    <p data-kn="© 2026 MoneyMate | ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಹಣಕಾಸು ಸಾಕ್ಷರತೆ">© 2026 MoneyMate | Financial Literacy for Rural Households</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="tracker.js"></script>
+  <script src="enhance.js"></script>
+</body>
+</html>

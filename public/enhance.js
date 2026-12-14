@@ -13,6 +13,16 @@
   var navLinks = document.querySelector(".nav-links");
   var here = location.pathname.split("/").pop() || "index.html";
 
+  // Add the Tracker link to the menu on pages that do not have it yet
+  if (navLinks && !navLinks.querySelector('a[href="tracker.html"]')) {
+    var tl = document.createElement("a");
+    tl.href = "tracker.html";
+    tl.setAttribute("data-kn", "ಖರ್ಚು ಟ್ರ್ಯಾಕರ್");
+    tl.textContent = "Tracker";
+    var fraudLink = navLinks.querySelector('a[href="fraud.html"]');
+    navLinks.insertBefore(tl, fraudLink || null);
+  }
+
   document.querySelectorAll(".nav-links a").forEach(function (a) {
     if (a.getAttribute("href") === here) {
       a.classList.add("active");
@@ -263,4 +273,12 @@
       }, 60);
     });
   }
+})();
+
+/* Load the chat helper on every page */
+(function () {
+  var s = document.createElement("script");
+  s.src = "chatbot.js";
+  s.defer = true;
+  document.body.appendChild(s);
 })();

@@ -6,7 +6,7 @@ const app = express();
 const db = require("./database");
 
 // 3. Choose the port (the "door number" of our server)
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 // 4. Let the server read JSON data sent by the browser (needed later)
 app.use(express.json());
